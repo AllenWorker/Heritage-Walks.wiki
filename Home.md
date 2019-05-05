@@ -26,6 +26,8 @@ This is how to run the application on laragon:
        *   DB_DATABASE to the database name you have created, 
        *   DB_USERNAME to either root or if you have created a user ,that name,
        *   DB_PASSWORD to the root password or the user's password. If it's nothing leave it blank.
+    * If you wish to have a user instead of using the root. look at how to install laragon page to get information on how 
+      to add a user to laragon. 
 7. Save the file as .env in the same file this may not work so copy and paste the file then rename it. (if it still 
    doesn't work please make an issue of this) 
 8. now enter back into the terminal and enter `php artisan serve ` this should run the program.  should appear with this 
