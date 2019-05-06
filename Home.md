@@ -1,4 +1,4 @@
-# Heritage Walks Project Part 1
+# Heritage Walks Project - Admin Portal
 This project is an admin portal for an upcoming mobile application.  
 Will be an application which users use as a tour guide to see where
 certain locations are and get information on these locations.
