@@ -1,5 +1,4 @@
 ##Installing Laragon
-
 1. Go to the Laragon download page [here](https://laragon.org/download/) and download the full version.
 2. Once downloaded run the exe file and install Laragon on to your PC.
 3. Go through the installer and ensure that it installs correctly.
