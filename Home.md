@@ -11,4 +11,4 @@ and Laragon (an all in one web/database setup for Windows).
 
 Below is a series of links containing additional instructions and information:
 
-[Installation](Installation.md)
+[Installation](https://github.com/AllenWorker/Heritage-Walks/wiki/Installation)
