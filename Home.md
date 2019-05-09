@@ -13,3 +13,4 @@ Below is a series of links containing additional instructions and information:
 
 * [Installation](https://github.com/AllenWorker/Heritage-Walks/wiki/Installation)
 * [Creating a database and new user using Laragon & HeidiSQL](https://github.com/AllenWorker/Heritage-Walks/wiki/Creating-a-database)
+* [Web API](https://github.com/AllenWorker/Heritage-Walks/wiki/Web-APIs)

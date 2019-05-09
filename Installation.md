@@ -1,6 +1,6 @@
 # Installation
 
-##### **_These installation instructions assume you are on Windows and using Laragon to setup the Admin Portal!_**
+**_These installation instructions assume you are on Windows and using Laragon to setup the Admin Portal!_**
 
 ## Installing Laragon
 1. Go to the Laragon download page [here](https://laragon.org/download/) and download the full version.
