@@ -11,4 +11,5 @@ and Laragon (an all in one web/database setup for Windows).
 
 Below is a series of links containing additional instructions and information:
 
-[Installation](https://github.com/AllenWorker/Heritage-Walks/wiki/Installation)
+* [Installation](https://github.com/AllenWorker/Heritage-Walks/wiki/Installation)
+* [Creating a database and new user using Laragon & HeidiSQL](https://github.com/AllenWorker/Heritage-Walks/wiki/Creating-a-database)

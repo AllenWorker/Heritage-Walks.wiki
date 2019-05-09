@@ -1,8 +1,8 @@
-## Installation
+# Installation
 
-# These installation instructions assume you are on Windows and using Laragon to setup the Admin Portal!
+**_These installation instructions assume you are on Windows and using Laragon to setup the Admin Portal!_**
 
-### Installing Laragon
+## Installing Laragon
 1. Go to the Laragon download page [here](https://laragon.org/download/) and download the full version.
 2. Once downloaded, run the exe file and install Laragon on to your PC.
 3. Go through the installer and ensure that it installs correctly.
@@ -10,7 +10,7 @@
 	Ignore these as they will not cause any issue once the install is finished.
 5. Once the install finishes, Laragon should start.
 
-### Install and setup admin portal
+## Install and setup admin portal
 1. Download the admin portal and extract it to the directory you would like to run it from.
 2. Open Laragon and press the `Run` button, if the services are not already running.
 3. Next, open the Terminal and HeidiSQL by clicking the `Database` and `Terminal` buttons.
@@ -33,13 +33,14 @@
 13. Open a web browser (Internet Explorer not supported at this time), and enter the following into the address bar: [`http://127.0.0.1:8000/`](http://127.0.0.1:8000/)  
 14. You should now see the admin portal, log in page.
 
-### Terminal Commands
+## Terminal Commands
 * Change Directory = cd
 
 ## Known Issues
-* Currently there is a registration page to allow for the creation of a user. This will be removed once the admin portal enters final release, as it would allow anyone to access and modify the database.
+* Currently there is a registration page to allow for the creation of a user.
+ This will be removed once the admin portal enters final release, as it would allow anyone to access and modify the database.
  
-### Troubleshooting
+## Troubleshooting
 * If you get an Nginx error when starting Laragon that states that port 80 is being blocked by a system process, then you will need to go into the Laragon settings by clicking the settings button in the top right hand corner of the Laragon window, click on the `Service and Ports` tab and 
  change the Nginx port number within there to a different value.
  The commonly used value other than 80 is 81.
