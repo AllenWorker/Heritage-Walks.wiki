@@ -3,7 +3,7 @@ Once the Admin Portal is set up and running the following web URLs will enable y
 
 | URL | API Method | Additional Information |
 |-----|:----------:|------------------------|
-| [http://127.0.0.1:800/api/stops](http://127.0.0.1:800/api/stops)         |GET|
-| [http://127.0.0.1:800/api/stops/id](http://127.0.0.1:800/api/stops/{id}) |GET| ID has to be manually input. It is the ID value from the database table `stops`
-| [http://127.0.0.1:800/api/trails](http://127.0.0.1:800/api/trails)         |GET|
-| [http://127.0.0.1:800/api/trails/id](http://127.0.0.1:800/api/trails/{id}) |GET| ID has to be manually input. It is the ID value from the database table `trails`
+| [http://127.0.0.1:8000/api/stops](http://127.0.0.1:8000/api/stops)         |GET|
+| [http://127.0.0.1:8000/api/stops/id](http://127.0.0.1:8000/api/stops/{id}) |GET| ID has to be manually input. It is the ID value from the database table `stops`
+| [http://127.0.0.1:8000/api/trails](http://127.0.0.1:8000/api/trails)         |GET|
+| [http://127.0.0.1:8000/api/trails/id](http://127.0.0.1:8000/api/trails/{id}) |GET| ID has to be manually input. It is the ID value from the database table `trails`
