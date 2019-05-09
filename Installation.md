@@ -1,6 +1,6 @@
 # Installation
 
-**_These installation instructions assume you are on Windows and using Laragon to setup the Admin Portal!_**
+##### **_These installation instructions assume you are on Windows and using Laragon to setup the Admin Portal!_**
 
 ## Installing Laragon
 1. Go to the Laragon download page [here](https://laragon.org/download/) and download the full version.
@@ -10,7 +10,7 @@
 	Ignore these as they will not cause any issue once the install is finished.
 5. Once the install finishes, Laragon should start.
 
-## Install and setup admin portal
+## Installing and Setting Up the Admin Portal
 1. Download the admin portal and extract it to the directory you would like to run it from.
 2. Open Laragon and press the `Run` button, if the services are not already running.
 3. Next, open the Terminal and HeidiSQL by clicking the `Database` and `Terminal` buttons.
