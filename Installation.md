@@ -18,9 +18,10 @@
 5. Now, still in the database manager, create a new user and give it permissions to allow it to access and modify the database you have just created (detailed instructions [here](https://github.com/AllenWorker/Heritage-Walks/wiki/Creating-a-database)).
 6. Next, click into the Terminal window and change into the Heritage Walks directory that you set up earlier.
     * If the directory isn't on your primary drive (C:), type in the drive's designated letter first. For example, `D:`
-    *  Example Command: cd C:/Users/1/Documents/project/Heritage-Walks
-7. Now that you are inside the admin portal directory run the following command. This command installs the necessary additional software to run the admin portal
-    * `composer install`
+    * Example Command: cd C:/Users/1/Documents/project/Heritage-Walks
+7. Now that you are inside the admin portal directory run the following commands.
+    * This command will install all of the packages required to run the admin portal: `composer install`
+    * This command will generate a new application key. If this command is not run, the admin portal will not be accessible after it is run: `php artisan key:generate`
 8. You now need to locate the .env.example file within the Terminal or Windows Explorer (or other equivalent) and make a copy of it. Rename it to .env
     * If Windows says `You must type a file name`, then add a period (.) to the end of the name so it looks as follows: `.env.`. This will actually rename the file as necessary. Windows will also come up with another additional error, just bypass it by clicking `OK`
 9. Now open the new `.env` file within a text editor or code editor (examples include: Notepad++, PHPStorm, or even WordPad) and modify the following values to match the name of the database and user you created earlier:
