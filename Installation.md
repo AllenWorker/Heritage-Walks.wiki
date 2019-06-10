@@ -1,6 +1,6 @@
 # Installation
 
-**_These installation instructions assume you are on Windows and using Laragon to setup the Admin Portal!_**
+**_These installation instructions assume you are on Windows and using Laragon to setup the Admin Portal! This also assumes that you are installing this software from scratch with no prior version installed._**
 
 ## Installing Laragon
 1. Go to the Laragon download page [here](https://laragon.org/download/) and download the full version.
@@ -33,6 +33,8 @@
 12. Next, enter `php artisan serve`. This should start the program, and connect it to the database.
 13. Open a web browser (Internet Explorer not supported at this time), and enter the following into the address bar: [`http://127.0.0.1:8000/`](http://127.0.0.1:8000/)  
 14. You should now see the admin portal, log in page.
+15. You can now log in using the default username and password, `Administrator` and `Password!` <br>In order to modify these you will have to modify a couple of lines of code for the time being as we don't currently have an interface to change them.
+
 
 ## Terminal Commands
 * Change Directory = cd
